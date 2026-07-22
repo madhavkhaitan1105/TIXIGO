@@ -1,6 +1,6 @@
-# **Tixly - Smart Ticket Booking System 🎟️**  
+# **Tixigo - Smart Ticket Booking System 🎟️**  
 
-### **🚀 Live Demo:**  https://tixigo-1.onrender.com/
+### ** Live Demo:**  https://tixigo-1.onrender.com/
 <br />
 
 ![image](https://github.com/user-attachments/assets/2d5c575a-8c9b-4d47-9488-4c378343215e)
