@@ -3,7 +3,7 @@
 ### ** Live Demo:**  https://tixigo-1.onrender.com/
 <br />
 
-![image]([https://github.com/user-attachments/assets/2d5c575a-8c9b-4d47-9488-4c378343215e](https://github.com/madhavkhaitan1105/TIXIGO/blob/main/Frontend/TIXIGO.png))
+![image](https://github.com/madhavkhaitan1105/TIXIGO/blob/main/Frontend/TIXIGO.png)
 
 
 ### **📌 Overview**  
